@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Electronic logging devices (ELDs) explained for small US carriers</title>
+<meta name="description" content="Who needs an ELD, the short-haul, 8-day and pre-2000 exceptions, what the device records, choosing a registered ELD, roadside transfer, malfunctions and records to keep.">
+<link rel="canonical" href="https://fleetsafetynotes.co.uk/eld-guide-small-carriers.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- AdSense: paste your AdSense <script> tag here after you sign up (see README) -->
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="28" height="28" rx="6" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M15 6 L23 22 H7 Z" fill="#fff"/><rect x="14" y="12" width="2" height="5" fill="#1d4f91"/><rect x="14" y="18.5" width="2" height="2" fill="#1d4f91"/></svg><span>Fleet Safety Notes</span></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="index.html#guides" aria-current="page">Guides</a><a href="fuel-cost-calculator.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main>
+<section class="article-head band"><div class="wrap">
+<h1>Electronic logging devices (ELDs) explained for small US carriers</h1>
+<p>Who needs an ELD, who is excepted, what the device records, how to choose one that stays legal, and what to do at a roadside inspection or when the device fails.</p>
+<div class="meta">Compliance guide · By the Fleet Safety Notes editorial team · Last reviewed December 2026 · About 9 minutes</div>
+</div></section>
+
+<article class="prose">
+<nav class="toc" aria-label="On this page">
+<a href="#what">What an ELD is</a><a href="#who">Who needs one</a><a href="#records">What it records</a><a href="#hos">The limits it tracks</a><a href="#choose">Choosing an ELD</a><a href="#roadside">At the roadside</a><a href="#malfunction">Malfunctions</a><a href="#docs">Records to keep</a><a href="#example">Worked example</a><a href="#elsewhere">Outside the US</a><a href="#checklist">Checklist</a><a href="#sources">Sources</a>
+</nav>
+
+<p>If you run a handful of trucks or buses in the United States, the electronic logging device (ELD) rule is one of the federal requirements you are most likely to meet at a roadside inspection. The rule itself is not new: it has applied in full since late 2019. But small carriers still get caught out by the exceptions, by devices being removed from the federal list, and by what has to happen when a unit stops working. This guide walks through the parts that matter most for a small operation.</p>
+<div class="note warn">This is general information about US federal rules, not legal advice. Intrastate rules are set by each state and can differ. Always check the current text of 49 CFR Part 395 and the Federal Motor Carrier Safety Administration (FMCSA) website before making a compliance decision.</div>
+
+<h2 id="what">What an ELD is, and what it is not</h2>
+<p>An ELD is a device or app that is synchronised with the vehicle's engine so that driving time is recorded automatically, rather than drawn by hand on a paper log grid. FMCSA is clear that the ELD rule did not change the hours-of-service limits themselves; it changed how compliance with those limits is recorded and shared.</p>
+<p>An ELD is also not the same thing as a general GPS tracker. Many <a href="what-is-fleet-telematics.html">fleet telematics</a> systems include an ELD function, but a tracker that only reports location cannot meet the rule on its own, because the device must capture engine data such as engine hours and vehicle miles. Our guide to <a href="obd-vs-hardwired-trackers.html">plug-in versus hard-wired trackers</a> covers how ELDs connect to the engine.</p>
+
+<h2 id="who">Who needs an ELD</h2>
+<p>The rule applies to most motor carriers and drivers who are required to keep records of duty status (RODS) under 49 CFR 395.8. It covers buses as well as trucks, and it applies to drivers based in Canada and Mexico when they operate in the US. If a driver does not have to keep RODS at all, they do not need an ELD. The main exceptions are summarised below.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Situation</th><th>ELD required?</th><th>What the driver still needs</th></tr></thead>
+<tbody>
+<tr><td>Short-haul: stays within 150 air-miles of the normal work reporting location and is released within 14 consecutive hours</td><td>No</td><td>The carrier keeps time records (on-duty start, release time, daily hours and the 7-day total) for 6 months</td></tr>
+<tr><td>Driver needs RODS on no more than 8 days in any 30-day period</td><td>No</td><td>Paper logs or logging software on the days RODS are needed</td></tr>
+<tr><td>Driveaway-towaway, where the vehicle driven is the cargo, or the load is a motorhome or RV trailer</td><td>No</td><td>Paper logs or logging software</td></tr>
+<tr><td>Vehicle or engine older than model year 2000</td><td>No</td><td>Paper logs or logging software; the carrier keeps records of engine changes</td></tr>
+<tr><td>Everyone else who must keep RODS</td><td>Yes</td><td>A registered ELD and the in-vehicle information packet</td></tr>
+</tbody></table></div>
+<p>Two details trip people up. First, the 8-day limit is a rolling window: a short-haul driver who breaks the short-haul conditions on a ninth day within 30 days needs an ELD from that point. Second, the model-year exception is judged mainly from the VIN on the registration, but FMCSA's FAQ says a vehicle fitted with a pre-2000 engine (for example a glider kit) is also excepted, while a 2000-or-newer vehicle without an engine control module is not, and must use a device that works without one.</p>
+
+<h2 id="records">What an ELD records</h2>
+<p>The technical specification in Appendix A to Part 395 sets out what every compliant device must capture. In plain terms, at each change of duty status it records:</p>
+<ul>
+<li>the date and time, synchronised to UTC</li>
+<li>the vehicle's location, to within about a mile (less precisely during authorised personal use)</li>
+<li>engine hours and vehicle miles</li>
+<li>the logged-in driver, plus the vehicle and carrier details</li>
+<li>engine power-up and shut-down, log-ins and log-outs, and malfunction or diagnostic events</li>
+</ul>
+<p>While the vehicle is moving, the device also records an intermediate location roughly every hour. Driving with nobody logged in is recorded against an "unidentified driver" profile. When a driver logs in, they must accept or reject that time, and the carrier must either assign unclaimed time to the right driver or note why it is unassigned.</p>
+<p>Drivers can edit and annotate their own records, but the original entry is never overwritten, edits need a note, and automatically recorded driving time cannot be shortened. If a carrier or back-office user proposes an edit, the driver must confirm or reject it on the device. Yard moves and personal conveyance only appear as options if the carrier has switched them on for that driver.</p>
+
+<h2 id="hos">The hours-of-service limits an ELD tracks</h2>
+<p>The ELD simply records time; the limits come from the hours-of-service rules. FMCSA's summary sets out the core federal limits for interstate drivers:</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Rule</th><th>Property-carrying (trucks)</th><th>Passenger-carrying (buses)</th></tr></thead>
+<tbody>
+<tr><td>Driving limit</td><td>11 hours after 10 consecutive hours off duty</td><td>10 hours after 8 consecutive hours off duty</td></tr>
+<tr><td>On-duty window</td><td>No driving beyond the 14th hour after coming on duty</td><td>No driving after 15 hours on duty</td></tr>
+<tr><td>Break</td><td>30 minutes of non-driving time after 8 cumulative hours of driving</td><td>No equivalent break rule</td></tr>
+<tr><td>Weekly limit</td><td>60 hours in 7 days or 70 hours in 8 days; can restart after 34 hours off</td><td>60 hours in 7 days or 70 hours in 8 days</td></tr>
+<tr><td>Adverse driving conditions</td><td>Driving limit and window may each be extended by up to 2 hours</td><td>Driving and on-duty limits may each be extended by up to 2 hours</td></tr>
+</tbody></table></div>
+<p>Sleeper-berth splits and other exceptions also exist. Most ELD apps show drivers a countdown for each limit, which is useful, but the driver and carrier remain responsible for compliance, not the software.</p>
+
+<h2 id="choose">Choosing an ELD that stays legal</h2>
+<p>ELDs are self-certified by their makers and then registered on FMCSA's list. Carriers may only use devices on that list, and FMCSA can remove a device that it finds does not meet the specification. That is the biggest risk small carriers underestimate. In its August 2026 notice removing five devices, for example, FMCSA told affected carriers to switch to paper logs or logging software straight away and to replace the devices within 60 days, after which they would be treated as having no ELD at all.</p>
+<p>Questions worth asking before you sign up:</p>
+<ol>
+<li><strong>Is the exact model registered?</strong> Check the device name and model number against FMCSA's list yourself, not just the vendor's marketing.</li>
+<li><strong>What happens if it is revoked?</strong> Ask whether the provider will replace hardware at no cost and whether you can leave the contract early. Our guide to <a href="gps-fleet-tracking-costs.html">tracking contracts and hidden fees</a> covers the clauses to look for.</li>
+<li><strong>Does it fit every vehicle?</strong> Confirm engine compatibility for each truck, including older or glider vehicles.</li>
+<li><strong>How does it transfer data?</strong> Telematics ELDs must support both wireless web services and email; local ELDs must support both USB 2.0 and Bluetooth. Ask which your unit uses and test it before day one.</li>
+<li><strong>Does it rely on mobile coverage?</strong> FMCSA advises carriers to think about routes with poor cellular signal.</li>
+<li><strong>Can you export your data?</strong> You must keep records for six months, so make sure you can get them out if you change providers.</li>
+</ol>
+
+<h2 id="roadside">At a roadside inspection</h2>
+<p>On request, the ELD must be able to produce the driver's records for the current 24-hour period and the previous 7 consecutive days, either on screen or as a printout, and send them electronically using one of the methods above. Under 49 CFR 395.22, each driver must also have an ELD information packet in the vehicle containing:</p>
+<ul>
+<li>an instruction sheet explaining how to transfer records to a safety official</li>
+<li>an instruction sheet explaining how to report a malfunction and keep records during one</li>
+<li>a supply of blank paper log graph-grids covering at least 8 days</li>
+</ul>
+<p>A 2026 FMCSA rule removed the old requirement to carry the device's user's manual in the cab, so a paper manual is now optional. The instruction sheets and blank grids are still required.</p>
+
+<h2 id="malfunction">When the ELD malfunctions</h2>
+<p>Section 395.34 sets out a clear sequence. It is worth printing as part of the instruction sheet:</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Who</th><th>What</th><th>Deadline</th></tr></thead>
+<tbody>
+<tr><td>Driver</td><td>Note the malfunction and give the carrier written notice</td><td>Within 24 hours</td></tr>
+<tr><td>Driver</td><td>Reconstruct RODS for the current day and the previous 7 days on paper grids, unless the records are already available or can be retrieved from the ELD</td><td>Immediately</td></tr>
+<tr><td>Driver</td><td>Keep paper logs until the ELD is repaired or replaced</td><td>Ongoing</td></tr>
+<tr><td>Carrier</td><td>Repair, replace or service the device</td><td>Within 8 days of discovering it or being told</td></tr>
+<tr><td>Carrier</td><td>If more time is needed, ask the FMCSA Division Administrator covering its principal place of business for an extension</td><td>Within 5 days of the driver's notice</td></tr>
+</tbody></table></div>
+
+<h2 id="docs">Records the carrier must keep</h2>
+<ul>
+<li><strong>ELD records and back-ups:</strong> at least 6 months.</li>
+<li><strong>Supporting documents</strong> such as bills of lading, dispatch records, expense receipts, electronic messages and payroll records: up to 8 per driver per 24-hour period, kept for 6 months. Drivers must hand them in within 13 days.</li>
+<li><strong>Unidentified driving records:</strong> 6 months, and available at inspections.</li>
+<li><strong>Short-haul time records</strong> for excepted drivers: 6 months.</li>
+</ul>
+
+<h2 id="example">Worked example: a three-truck carrier</h2>
+<p>Imagine a small interstate carrier with three trucks:</p>
+<ul>
+<li><strong>Truck A</strong> does local deliveries, always within about 80 air-miles of the yard, and the driver is usually released within 11 hours. This driver can use the short-haul exception with timecards. On the occasional long day when the driver goes beyond 14 hours, RODS are needed for that day, and paper logs are fine as long as it happens on no more than 8 days in any 30. If those long days become regular, the truck needs an ELD.</li>
+<li><strong>Truck B</strong> is a 1998 model-year tractor used for regional runs. It is excepted from the ELD rule, but the driver still keeps paper RODS every day those are required.</li>
+<li><strong>Truck C</strong> runs long-haul across several states. It needs a registered ELD, the information packet in the cab, and the carrier keeps ELD data and supporting documents for 6 months.</li>
+</ul>
+<p>Even here, many carriers put a single provider in all three vehicles so that tracking, maintenance alerts and <a href="driver-risk-scores.html">driver safety data</a> sit in one system, and so a driver can switch trucks without changing paperwork. That is a business choice, not a legal requirement.</p>
+
+<h2 id="elsewhere">Outside the US</h2>
+<p>Canada has its own ELD requirement for federally regulated carriers. Unlike the US, Canadian ELDs must be certified by an accredited third-party body and appear on Transport Canada's list, and US-based drivers working in Canada must follow the Canadian rules. In the UK and EU, heavy goods vehicles use tachographs instead, under a different set of driving and rest rules. Check the regulator in each country you operate in.</p>
+<p>US rules may also change. FMCSA has had an "ELD revisions" rulemaking on its regulatory agenda since an advance notice in 2022, aimed at clarifying the rule and technical specifications. Check FMCSA's ELD site for any proposed or final rule before relying on details here.</p>
+
+<h2 id="checklist">Small carrier ELD checklist</h2>
+<ul>
+<li>Decide, driver by driver and vehicle by vehicle, whether an exception applies, and keep evidence of it</li>
+<li>Confirm your ELD model is on FMCSA's registered list, and recheck it every few months</li>
+<li>Put the information packet (two instruction sheets plus 8 days of blank grids) in every cab</li>
+<li>Test a data transfer before the first inspection, not during it</li>
+<li>Set up who can propose edits, and switch on yard moves or personal conveyance only for drivers who need them</li>
+<li>Review unidentified driving records every week</li>
+<li>Write down your malfunction procedure, including the 24-hour notice and 8-day repair deadline</li>
+<li>Collect supporting documents within 13 days and keep everything for 6 months</li>
+<li>Train drivers and office staff, and retrain when the device or rules change</li>
+</ul>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>eCFR, <a href="https://www.ecfr.gov/current/title-49/subtitle-B/chapter-III/subchapter-B/part-395">49 CFR Part 395: Hours of Service of Drivers (including Appendix A, ELD technical specifications)</a></li>
+<li>Federal Motor Carrier Safety Administration, <a href="https://www.fmcsa.dot.gov/hours-service/elds/electronic-logging-devices">Electronic Logging Devices</a></li>
+<li>Federal Motor Carrier Safety Administration, <a href="https://eld.fmcsa.dot.gov/industry">ELD: Drivers and Motor Carriers</a></li>
+<li>Federal Motor Carrier Safety Administration, <a href="https://www.fmcsa.dot.gov/hours-service/elds/who-must-comply-electronic-logging-device-eld-rule">Who must comply with the ELD rule?</a></li>
+<li>Federal Motor Carrier Safety Administration, <a href="https://eld.fmcsa.dot.gov/FAQ/Topics?name=ELD_Exceptions_and_Exemptions">ELD FAQ: exceptions and exemptions</a></li>
+<li>Federal Motor Carrier Safety Administration, <a href="https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations">Summary of Hours of Service Regulations</a></li>
+<li>Federal Motor Carrier Safety Administration, <a href="https://www.fmcsa.dot.gov/newsroom/fmcsa-removes-five-devices-list-registered-electronic-logging-devices-0">FMCSA removes five devices from list of registered ELDs (August 2026)</a></li>
+<li>Federal Register (public inspection), <a href="https://public-inspection.federalregister.gov/2026-12448.pdf">Rescinding the requirement for ELD operator's manual located in commercial motor vehicles</a></li>
+<li>Reginfo.gov, <a href="https://www.reginfo.gov/public/do/eAgendaViewRule?pubId=202504&amp;RIN=2126-AC50">Electronic Logging Device (ELD) Revisions, RIN 2126-AC50</a></li>
+<li>Transport Canada, <a href="https://tc.canada.ca/en/road-transportation/electronic-logging-devices/electronic-logging-devices-commercial-drivers-motor-carriers">Electronic logging devices for commercial drivers and motor carriers</a></li>
+</ul>
+</article>
+
+</main>
+<footer><div class="wrap">
+<span>&copy; 2026 Fleet Safety Notes. Independent guides for fleet operators.</span>
+<nav aria-label="Footer"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-standards.html">Editorial standards</a><a href="privacy.html">Privacy policy</a><a href="privacy.html#disclaimer">Disclaimer</a></nav>
+</div></footer>
+</body>
+</html>
