@@ -24,7 +24,7 @@ This folder is not published (GitHub Pages ignores folders that start with `_`).
 - [x] Tachographs explained for UK and EU operators
 ### Dash cams & video
 - [x] How to choose a dash cam for a small fleet
-- [ ] Forward-facing vs dual-facing dash cams: privacy, cost and benefits
+- [x] Forward-facing vs dual-facing dash cams: privacy, cost and benefits
 - [ ] How to use dash cam footage in an insurance claim
 - [ ] Dash cam installation checklist for vans and trucks
 - [ ] AI dash cam alerts explained: what they detect and how accurate they are
@@ -58,3 +58,4 @@ This folder is not published (GitHub Pages ignores folders that start with `_`).
 - 2026-11-27: obd-vs-hardwired-trackers.html, OBD-II plug-in vs hard-wired trackers: which is right for your fleet?
 - 2026-12-03: eld-guide-small-carriers.html, Electronic logging devices (ELDs) explained for small US carriers (root page went live; source, build.py entry, card and plan were restored on 2026-12-08).
 - 2026-12-08: tachographs-uk-eu-guide.html, Tachographs explained for UK and EU operators. Owner-decision reminder sent (next due ~2027-01-05). Growth idea mentioned: Google Search Console (free) + note that canonical/sitemap DOMAIN in build.py points to fleetsafetynotes.co.uk, which did not resolve.
+- 2026-12-11: forward-vs-dual-facing-dash-cams.html, Forward-facing vs dual-facing dash cams: privacy, cost and benefits. No new growth idea this run.
