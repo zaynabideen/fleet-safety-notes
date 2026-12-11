@@ -24,6 +24,8 @@ PAGES = [
      "Who needs an ELD, the short-haul, 8-day and pre-2000 exceptions, what the device records, choosing a registered ELD, roadside transfer, malfunctions and records to keep.", "guides"),
     ("tachographs-uk-eu-guide.html", "Tachographs explained for UK and EU operators",
      "Which vehicles need a tachograph, analogue vs digital vs smart units, the 2026 rule for vans on international work, cards, download and calibration deadlines, with a checklist.", "guides"),
+    ("forward-vs-dual-facing-dash-cams.html", "Forward-facing vs dual-facing dash cams: privacy, cost and benefits",
+     "Road-facing vs driver-facing fleet dash cams compared: what each proves and prevents, cost drivers, privacy rules in the UK, EU, US, Canada and Australia, and a rollout checklist.", "guides"),
     ("fuel-cost-calculator.html", "Fleet fuel cost calculator (miles or km, mpg or L/100km, any currency)",
      "Work out weekly, monthly and yearly fuel cost for your fleet, and what a small mpg improvement would save.", "tools"),
     ("about.html", "About Fleet Safety Notes", "Our mission, what we cover and how Fleet Safety Notes stays independent.", "about"),
