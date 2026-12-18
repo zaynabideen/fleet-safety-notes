@@ -26,6 +26,8 @@ PAGES = [
      "Which vehicles need a tachograph, analogue vs digital vs smart units, the 2026 rule for vans on international work, cards, download and calibration deadlines, with a checklist.", "guides"),
     ("forward-vs-dual-facing-dash-cams.html", "Forward-facing vs dual-facing dash cams: privacy, cost and benefits",
      "Road-facing vs driver-facing fleet dash cams compared: what each proves and prevents, cost drivers, privacy rules in the UK, EU, US, Canada and Australia, and a rollout checklist.", "guides"),
+    ("dash-cam-footage-insurance-claims.html", "How to use dash cam footage in an insurance claim",
+     "A fleet guide to using dash cam footage in insurance claims: first-hour checklist, preserving the original file, what to send, rules in the UK, EU, US, Canada and Australia, and a footage log template.", "guides"),
     ("fuel-cost-calculator.html", "Fleet fuel cost calculator (miles or km, mpg or L/100km, any currency)",
      "Work out weekly, monthly and yearly fuel cost for your fleet, and what a small mpg improvement would save.", "tools"),
     ("about.html", "About Fleet Safety Notes", "Our mission, what we cover and how Fleet Safety Notes stays independent.", "about"),
