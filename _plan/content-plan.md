@@ -61,3 +61,4 @@ This folder is not published (GitHub Pages ignores folders that start with `_`).
 - 2026-12-11: forward-vs-dual-facing-dash-cams.html, Forward-facing vs dual-facing dash cams: privacy, cost and benefits. No new growth idea this run.
 - 2026-12-18: dash-cam-footage-insurance-claims.html, How to use dash cam footage in an insurance claim. Growth idea mentioned: Bing Webmaster Tools (free; can import site + sitemap from Google Search Console).
 - 2026-12-20: dash-cam-installation-checklist.html, Dash cam installation checklist for vans and trucks (manual Sunday run; next backlog topic used). No new growth idea this run.
+- 2026-12-22: fleet-weekly-roundup-2026-12-22.html, Fleet Weekly Roundup – 22 December 2026 (first roundup; Monday run fired a day late, so the roundup was published Tuesday and the Tuesday backlog run follows). No new growth idea this run.
