@@ -32,6 +32,8 @@ PAGES = [
      "A step-by-step fleet dash cam installation checklist: windscreen rules in the US, UK and Australia, wiring and battery protection, airbag zones, camera aiming, testing, driver notices and an installation record template.", "guides"),
     ("fleet-weekly-roundup-2026-12-22.html", "Fleet Weekly Roundup – 22 December 2026",
      "This week in fleet safety: EU truck weight and length deal, FMCSA comment requests on passenger authorisation and NYC idling, the new UK bridge strike form, Ram pickup recalls and NHVR avoidance-route results.", "guides"),
+    ("ai-dash-cam-alerts-explained.html", "AI dash cam alerts explained: what they detect and how accurate they are",
+     "What fleet AI dash cams detect, in-cab vs manager alerts, precision vs recall, why false alerts happen, EU built-in distraction warnings, privacy rules and a pilot checklist.", "guides"),
     ("fuel-cost-calculator.html", "Fleet fuel cost calculator (miles or km, mpg or L/100km, any currency)",
      "Work out weekly, monthly and yearly fuel cost for your fleet, and what a small mpg improvement would save.", "tools"),
     ("about.html", "About Fleet Safety Notes", "Our mission, what we cover and how Fleet Safety Notes stays independent.", "about"),
