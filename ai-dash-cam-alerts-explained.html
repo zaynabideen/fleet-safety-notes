@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI dash cam alerts explained: what they detect and how accurate they are</title>
+<meta name="description" content="What fleet AI dash cams detect, in-cab vs manager alerts, precision vs recall, why false alerts happen, EU built-in distraction warnings, privacy rules and a pilot checklist.">
+<link rel="canonical" href="https://fleetsafetynotes.co.uk/ai-dash-cam-alerts-explained.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@700;800&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<!-- AdSense: paste your AdSense <script> tag here after you sign up (see README) -->
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="logo" href="index.html"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="1" y="1" width="28" height="28" rx="6" fill="none" stroke="#fff" stroke-width="2.5"/><path d="M15 6 L23 22 H7 Z" fill="#fff"/><rect x="14" y="12" width="2" height="5" fill="#1d4f91"/><rect x="14" y="18.5" width="2" height="2" fill="#1d4f91"/></svg><span>Fleet Safety Notes</span></a>
+<nav aria-label="Main"><a href="index.html">Home</a><a href="index.html#guides" aria-current="page">Guides</a><a href="fuel-cost-calculator.html">Tools</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<main>
+<section class="article-head band"><div class="wrap">
+<h1>AI dash cam alerts explained: what they detect and how accurate they are</h1>
+<p>What "AI" actually means in a fleet dash cam, the alerts most systems offer, why false alerts happen, how to read a vendor's accuracy claim, and how to test a system on your own vehicles before you trust it.</p>
+<div class="meta">Explainer · By the Fleet Safety Notes editorial team · Last reviewed December 2026 · About 11 minutes</div>
+</div></section>
+
+<article class="prose">
+<nav class="toc" aria-label="On this page">
+<a href="#how">How it works</a><a href="#detect">What they detect</a><a href="#alerts">In-cab vs manager alerts</a><a href="#accuracy">How accurate?</a><a href="#example">Worked example</a><a href="#errors">Why errors happen</a><a href="#builtin">Built-in monitoring</a><a href="#privacy">Privacy and law</a><a href="#pilot">Pilot checklist</a><a href="#sources">Sources</a>
+</nav>
+
+<p>A traditional dash cam is a recorder: it saves video and, at most, flags a clip when the accelerometer feels a hard brake or a bump. An "AI" dash cam adds software that looks at the video itself and tries to recognise what is happening: a vehicle too close ahead, a phone in the driver's hand, eyes closing for too long. When it recognises something, it can warn the driver in the cab, send a clip to a manager, or both.</p>
+<p>That is genuinely useful. A system that only reacts to harsh braking misses the driver who scrolled through messages at 60 mph and got lucky. But the word "AI" covers a wide range of quality, and every detection system makes mistakes. This guide explains what to expect, so you can set the system up sensibly and judge vendor claims with a clear head. If you are still choosing hardware, start with our <a href="dash-cam-guide.html">dash cam buyer's guide</a>.</p>
+
+<h2 id="how">How an AI dash cam works</h2>
+<ol>
+<li><strong>Cameras and sensors.</strong> A road-facing lens watches traffic and lane markings. A driver-facing lens, often with infrared lighting for night, watches the driver's head, hands and posture. GPS supplies speed and location, and motion sensors detect harsh manoeuvres and impacts.</li>
+<li><strong>A model on the device.</strong> A computer-vision model, trained by the vendor on large amounts of labelled video, runs inside the camera and scores each moment for the behaviours it was trained to spot. Running it on the device means the camera can beep within seconds without waiting for a mobile connection.</li>
+<li><strong>Rules on top of the model.</strong> The fleet's settings decide what happens next: minimum speed, how long a behaviour must last, whether the driver hears an alert, and whether a clip is uploaded.</li>
+<li><strong>Review.</strong> Uploaded clips land in a review queue. Some vendors add their own human reviewers before events reach the customer. Lytx, for example, says its detections combine machine vision and AI with human review.</li>
+</ol>
+<p>The road-facing and driver-facing lenses serve different purposes and raise different privacy questions. Our comparison of <a href="forward-vs-dual-facing-dash-cams.html">forward-facing vs dual-facing dash cams</a> covers that choice in detail.</p>
+
+<h2 id="detect">What AI dash cams typically detect</h2>
+<p>Names differ between vendors, but most systems group detections into a similar set. The table lists the common ones, which lens each needs, and the situations that most often cause a wrong alert. Always check the vendor's own list: support for each detection varies by camera model and subscription.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Detection</th><th>Lens</th><th>What it looks for</th><th>Common causes of wrong alerts</th></tr></thead>
+<tbody>
+<tr><td>Following distance (tailgating)</td><td>Road</td><td>Time gap to the vehicle ahead stays below a set threshold at speed</td><td>Vehicles cutting in, slow traffic merging, misread vehicles in adjacent lanes</td></tr>
+<tr><td>Forward collision warning</td><td>Road</td><td>Closing speed suggests a collision within a few seconds</td><td>Parked vehicles on bends, overhead signs, shadows</td></tr>
+<tr><td>Lane departure</td><td>Road</td><td>Vehicle crosses a lane line without signalling</td><td>Worn or missing markings, roadworks, snow, deliberate moves around obstacles</td></tr>
+<tr><td>Stop sign or rolling stop</td><td>Road + GPS</td><td>Vehicle does not come to a full stop where one is required</td><td>Missing or wrong map data, temporary signs</td></tr>
+<tr><td>Mobile phone use</td><td>Driver</td><td>Phone held in hand or to the ear while moving</td><td>Similar-shaped objects held near the face, hands-free calls with a hand near the ear</td></tr>
+<tr><td>Inattention / distraction</td><td>Driver</td><td>Eyes or head turned away from the road for too long</td><td>Checking mirrors in heavy traffic, reversing, sunglasses, poor camera angle</td></tr>
+<tr><td>Drowsiness</td><td>Driver</td><td>Signs such as long eye closures, yawning or head nodding</td><td>Squinting into low sun, lighting changes, glasses glare</td></tr>
+<tr><td>No seat belt</td><td>Driver</td><td>Belt not visible across the driver's body</td><td>Dark clothing, belt hidden by a jacket, camera aimed too high</td></tr>
+<tr><td>Camera obstruction</td><td>Either</td><td>Lens covered or blocked</td><td>Items hung from the mirror, sun visors, dirty glass</td></tr>
+</tbody></table></div>
+<p>The driver-facing detections map onto a broad idea of distraction. The US National Highway Traffic Safety Administration (NHTSA) defines distracted driving as any activity that takes attention away from driving, and describes three overlapping types: visual (eyes off the road), manual (hands off the wheel) and cognitive (mind off driving). Cameras can see the first two fairly well; the third, a driver lost in thought while looking straight ahead, is largely invisible to them.</p>
+<p>Samsara's documentation, for instance, lists following distance, forward collision warning, lane departure, distracted driving, drowsiness, railway crossing violations, no seat belt, camera obstruction and (in beta) pedestrian collision warning. Lytx says it can detect over 100 behaviours. A long list is not the same as a reliable list, so test the few that matter most to your fleet.</p>
+
+<h2 id="alerts">In-cab alerts vs manager events</h2>
+<p>There are two separate outputs, and you can usually configure them independently:</p>
+<ul>
+<li><strong>In-cab alerts</strong> are a beep or voice message for the driver, in the moment. Their value is that the driver corrects the behaviour immediately, before anyone else sees it.</li>
+<li><strong>Manager events</strong> are uploaded clips that feed a review queue, coaching sessions and <a href="driver-risk-scores.html">driver risk scores</a>.</li>
+</ul>
+<p>The settings behind them matter as much as the model. As an example of what is typically adjustable, Samsara's documentation describes a speed threshold below which distraction events are ignored (25 mph by default, with other options available), in-cab distraction alerts that are off by default, a choice of how many seconds of distraction trigger the alert, and daily and hourly caps on how many events per driver reach the review inbox. Other vendors offer similar controls under different names. Settings that are too sensitive bury managers in clips and train drivers to ignore the beeps; settings that are too relaxed miss the behaviour you bought the system to catch.</p>
+
+<h2 id="accuracy">How accurate are AI alerts?</h2>
+<p>Honestly: it depends on the system, the behaviour, the vehicle and how the camera was fitted, and there is no single figure that answers the question. Two ideas help you think about it clearly.</p>
+<ul>
+<li><strong>Precision</strong>: of the alerts the system raised, how many were real? Low precision means false alarms, wasted review time and annoyed drivers.</li>
+<li><strong>Recall</strong> (sometimes called detection rate): of the real events that happened, how many did the system catch? Low recall means risky behaviour goes unseen while the dashboard looks calm.</li>
+</ul>
+<p>The two pull against each other. Making a detection more sensitive catches more real events but also raises more false ones. This is why a single "accuracy" percentage tells you little unless you know what was measured. Lytx, for example, describes its in-cab detections as about 95% accurate on average, and its footnote notes that accuracy observed in a particular fleet may vary. That is a reasonable disclosure, and it shows the right questions to ask any vendor:</p>
+<ol>
+<li>Which metric is the figure: precision, recall, or something else?</li>
+<li>Is it an average across behaviours, or per behaviour? Phone detection and drowsiness detection can perform very differently.</li>
+<li>Is it measured before or after human review?</li>
+<li>Which vehicles, lighting conditions and camera models were in the test set?</li>
+<li>Has anyone outside the company tested it?</li>
+</ol>
+<p>Independent evidence is thin. A 2022 report from a research team at the Virginia Tech Transportation Institute on driver acceptance of driver-facing cameras noted that newer AI driver-facing features had not been independently tested. In that study's focus groups, drivers with camera experience described false alerts, such as a shadow being read as a vehicle, and said these undermined their trust. Samsara's own support pages state plainly that detection is not guaranteed and that false positives can occur. The practical answer is to measure performance on your own vehicles.</p>
+
+<h2 id="example">Worked example: measuring precision in a pilot</h2>
+<p>The numbers below are invented to show the method; they are not results from any real system.</p>
+<p>A fleet fits AI cameras to 10 vans for four weeks and turns on phone-use detection with in-cab alerts off, so drivers' behaviour is not yet changed by the beeps. A supervisor watches every flagged clip and marks it as genuine or false.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Item</th><th>Count</th></tr></thead>
+<tbody>
+<tr><td>Phone-use events flagged</td><td>80</td></tr>
+<tr><td>Confirmed genuine on review</td><td>60</td></tr>
+<tr><td>False (for example, a sandwich or a hands-free call)</td><td>20</td></tr>
+<tr><td>Precision (60 ÷ 80)</td><td>75%</td></tr>
+</tbody></table></div>
+<p>Precision is easy to measure because you only check what the system flagged. Recall is harder: you need to know what it missed. A simple approach is to pull a random sample of unflagged driving clips (if your system allows on-demand video retrieval and your privacy notice covers it), review them, and count any phone use the system failed to flag. If the sample shows misses, recall is lower than the dashboard suggests.</p>
+<p>In this example, one false alert in four is workable if a human checks every clip before talking to a driver. It is not good enough to discipline anyone on the alert alone. Repeat the measurement after changing settings or firmware.</p>
+
+<h2 id="errors">Why errors happen, and how to reduce them</h2>
+<ul>
+<li><strong>Camera position.</strong> Driver-facing detections need a clear view of the face, hands and torso. Samsara's guidance, for example, asks fleets to keep the driver's face and upper body clearly visible, remove objects hanging in the way and mount the camera correctly. Our <a href="dash-cam-installation-checklist.html">installation checklist</a> covers aiming and testing.</li>
+<li><strong>Accessories and lighting.</strong> The same vendor lists sunglasses, hats, masks and very dark or very bright conditions as factors that reduce accuracy.</li>
+<li><strong>Vehicle type.</strong> Models trained mostly on one cab layout may struggle in another, such as right-hand-drive vehicles or unusual seat positions.</li>
+<li><strong>Road context.</strong> A model cannot see why a driver acted. Crossing a line to give a cyclist room is good driving, but it can look like lane departure.</li>
+<li><strong>Settings.</strong> Low speed thresholds and short time limits generate more events, including in car parks and depots where the risk is lower.</li>
+</ul>
+
+<h2 id="builtin">Driver monitoring built into new vehicles</h2>
+<p>Camera-based driver monitoring is no longer only an aftermarket add-on. In the European Union, the General Safety Regulation requires an advanced driver distraction warning (ADDW) system in motor vehicles of categories M and N (cars, buses, vans and trucks). According to the EU, it has applied to all new passenger cars and vans since 7 July 2026, after first applying to new vehicle types.</p>
+<p>The technical rules in Delegated Regulation (EU) 2023/2590 are deliberately narrow. They target long visual distraction: the system must warn when the driver's gaze stays in a defined area below the forward view for about 3.5 seconds at 50 km/h or more, or about 6 seconds at 20 km/h or more, with some tolerances. The system must work without identifying the driver, and may record and keep only the data it needs to operate in a closed loop. In other words, a factory system warns the driver; it is not built to send clips to a fleet manager. That makes it a useful baseline, but it does not replace a fleet video system if you want coaching evidence.</p>
+
+<h2 id="privacy">Privacy and the law</h2>
+<p>Driver-facing AI processes images of identifiable people at work, so data protection law usually applies, and rules differ by country.</p>
+<ul>
+<li><strong>UK:</strong> the ICO's guidance on monitoring workers says a data protection impact assessment (DPIA) is required for monitoring likely to cause high risk to workers, and lists processing workers' biometric data as an example. Workers must be told what is collected, and how, before monitoring starts.</li>
+<li><strong>EU:</strong> GDPR applies in a similar way. In addition, Article 5(1)(f) of the EU AI Act, in force since 2 February 2025, bans AI that infers the emotions of people in the workplace, with an exception for systems put in place for medical or safety reasons. If a vendor markets "mood" or "stress" detection, ask how it fits that rule.</li>
+<li><strong>US, Canada and Australia:</strong> rules on workplace monitoring, biometric data and audio recording vary by state, province and territory. Check the privacy regulator and employment rules where your drivers are based.</li>
+</ul>
+<p>Beyond the law, acceptance matters. The VTTI-led focus groups found drivers worried about constant surveillance, audio recording and footage being used mainly to punish. The researchers' recommendations included involving drivers early, being clear about which behaviours trigger events, letting drivers self-correct before managers are notified, and using footage for recognition as well as correction. Good footage also protects drivers after a crash; see our guide to <a href="dash-cam-footage-insurance-claims.html">using dash cam footage in an insurance claim</a>.</p>
+<div class="note warn">This is general information, not legal advice. Check the current rules in each country where your vehicles operate before switching on driver-facing detection.</div>
+
+<h2 id="pilot">Checklist: piloting AI alerts</h2>
+<ul>
+<li>Choose two or three behaviours that match your real risks (for example, phone use and following distance) rather than switching everything on.</li>
+<li>Complete a DPIA or equivalent privacy assessment, and give drivers a written notice before the pilot starts.</li>
+<li>Fit and aim cameras carefully, then check a sample clip from every vehicle.</li>
+<li>Run two to four weeks with manager events on and in-cab alerts off to get a baseline.</li>
+<li>Review every flagged clip and record genuine vs false for each behaviour; calculate precision.</li>
+<li>Spot-check a random sample of unflagged footage to estimate what the system misses.</li>
+<li>Adjust speed thresholds, durations and event caps; measure again.</li>
+<li>Switch on in-cab alerts and agree a coaching process in which a person reviews every clip before talking to a driver.</li>
+<li>Never discipline a driver on an unreviewed AI alert.</li>
+<li>Repeat the check after firmware or model updates, and review settings every few months.</li>
+</ul>
+
+<h2 id="sources">Sources</h2>
+<ul>
+<li>EUR-Lex, <a href="https://eur-lex.europa.eu/eli/reg_del/2023/2590/oj/eng">Commission Delegated Regulation (EU) 2023/2590: advanced driver distraction warning systems</a></li>
+<li>EU Delegation to Montenegro (EEAS), <a href="https://www.eeas.europa.eu/delegations/montenegro/safer-cars-safer-roads-new-rules-take-effect_en">Safer cars, safer roads: new rules take effect (July 2026)</a></li>
+<li>European Commission AI Act Service Desk, <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5">AI Act Article 5: prohibited AI practices</a> and <a href="https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-113">Article 113: entry into force and application</a></li>
+<li>Information Commissioner's Office (UK), <a href="https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/employment/monitoring-workers/data-protection-and-monitoring-workers/">Data protection and monitoring workers</a></li>
+<li>NHTSA, <a href="https://nhtsa.gov/book/countermeasures-that-work/distracted-driving">Countermeasures That Work: distracted driving</a></li>
+<li>Camden, Glenn, Manke and Hanowski (NSTSCE / Virginia Tech Transportation Institute, 2022), <a href="https://vtechworks.lib.vt.edu/bitstreams/3fc528c7-8a74-40ec-bf5f-75117ef2d4f3/download">Fleet-based Driver Monitoring Systems: Accelerating CMV and Occupational Driver Acceptance of Driver-facing Cameras</a></li>
+<li>Samsara Help Center, <a href="https://kb.samsara.com/hc/articles/360043619011">AI event detection</a> and <a href="https://kb.samsara.com/hc/articles/360057221352">distracted driving detection</a></li>
+<li>Lytx, <a href="https://www.lytx.com/en-gb/features/machine-vision-and-artificial-intelligence">Machine vision and artificial intelligence</a></li>
+</ul>
+</article>
+
+</main>
+<footer><div class="wrap">
+<span>&copy; 2026 Fleet Safety Notes. Independent guides for fleet operators.</span>
+<nav aria-label="Footer"><a href="about.html">About</a><a href="contact.html">Contact</a><a href="editorial-standards.html">Editorial standards</a><a href="privacy.html">Privacy policy</a><a href="privacy.html#disclaimer">Disclaimer</a></nav>
+</div></footer>
+</body>
+</html>
