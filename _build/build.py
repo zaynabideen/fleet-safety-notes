@@ -34,6 +34,8 @@ PAGES = [
      "This week in fleet safety: EU truck weight and length deal, FMCSA comment requests on passenger authorisation and NYC idling, the new UK bridge strike form, Ram pickup recalls and NHVR avoidance-route results.", "guides"),
     ("ai-dash-cam-alerts-explained.html", "AI dash cam alerts explained: what they detect and how accurate they are",
      "What fleet AI dash cams detect, in-cab vs manager alerts, precision vs recall, why false alerts happen, EU built-in distraction warnings, privacy rules and a pilot checklist.", "guides"),
+    ("driver-coaching-programme.html", "How to run a driver coaching programme that drivers accept",
+     "What research says about coaching with dash cam and telematics data, why drivers push back, consultation rules in the UK, US and Australia, a coaching vs discipline policy table, a session script and a launch checklist.", "guides"),
     ("fuel-cost-calculator.html", "Fleet fuel cost calculator (miles or km, mpg or L/100km, any currency)",
      "Work out weekly, monthly and yearly fuel cost for your fleet, and what a small mpg improvement would save.", "tools"),
     ("about.html", "About Fleet Safety Notes", "Our mission, what we cover and how Fleet Safety Notes stays independent.", "about"),
