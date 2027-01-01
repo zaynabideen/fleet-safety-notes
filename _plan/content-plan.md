@@ -30,7 +30,7 @@ This folder is not published (GitHub Pages ignores folders that start with `_`).
 - [x] AI dash cam alerts explained: what they detect and how accurate they are
 ### Driver safety
 - [x] Driver risk scores explained
-- [ ] How to run a driver coaching programme that drivers accept
+- [x] How to run a driver coaching programme that drivers accept
 - [ ] Driver fatigue: warning signs, rules and prevention for fleets
 - [ ] Distracted driving and phone use: policies that work
 - [ ] Writing a fleet driver safety policy (with free template)
@@ -63,3 +63,4 @@ This folder is not published (GitHub Pages ignores folders that start with `_`).
 - 2026-12-20: dash-cam-installation-checklist.html, Dash cam installation checklist for vans and trucks (manual Sunday run; next backlog topic used). No new growth idea this run.
 - 2026-12-22: fleet-weekly-roundup-2026-12-22.html, Fleet Weekly Roundup – 22 December 2026 (first roundup; Monday run fired a day late, so the roundup was published Tuesday and the Tuesday backlog run follows). No new growth idea this run.
 - 2026-12-29: ai-dash-cam-alerts-explained.html, AI dash cam alerts explained: what they detect and how accurate they are (Tuesday backlog run; the Monday 2026-12-28 roundup did not run). No new growth idea this run.
+- 2027-01-01: driver-coaching-programme.html, How to run a driver coaching programme that drivers accept (Friday backlog run). Owner-decision reminder not sent (next due ~2027-01-05). No new growth idea this run.
